@@ -30,5 +30,7 @@ This project analyses the Netflix Movies and TV Shows dataset to understand cont
 - Explore regional content markets.
 - Expand content across different genres.
 
+## Dashboard Preview
 
-Bisht4126
+![Netflix Dashboard](Netflix_Dashboard_Screenshot.png)
+
