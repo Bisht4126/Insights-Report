@@ -31,6 +31,6 @@ This project analyses the Netflix Movies and TV Shows dataset to understand cont
 - Expand content across different genres.
 
 ## Dashboard Preview
+## Dashboard Preview
 
-![Netflix Dashboard](Netflix_Dashboard_Screenshot.png)
-
+![Netflix Power BI Dashboard](Dashboard.png)
