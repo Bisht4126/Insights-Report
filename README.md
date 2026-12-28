@@ -29,8 +29,3 @@ This project analyses the Netflix Movies and TV Shows dataset to understand cont
 - Increase the variety of TV shows.
 - Explore regional content markets.
 - Expand content across different genres.
-
-## Dashboard Preview
-## Dashboard Preview
-
-![Netflix Power BI Dashboard](Dashboard.png)
